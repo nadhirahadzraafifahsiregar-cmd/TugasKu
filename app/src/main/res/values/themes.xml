@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.TugasKu"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- WARNA UTAMA -->
+        <item name="colorPrimary">#397CF4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- WARNA CONTAINER -->
+        <item name="colorPrimaryContainer">#E5EDFF</item>
+        <item name="colorOnPrimaryContainer">#18376D</item>
+
+        <item name="colorSecondary">#7183A5</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="colorSecondaryContainer">#E9EEFF</item>
+        <item name="colorOnSecondaryContainer">#18376D</item>
+
+        <!-- BACKGROUND -->
+        <item name="android:colorBackground">#F7F9FF</item>
+        <item name="android:windowBackground">#F7F9FF</item>
+
+        <!-- CARD DAN PERMUKAAN -->
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#18376D</item>
+        <item name="colorOnSurfaceVariant">#7183A5</item>
+
+        <!-- BORDER -->
+        <item name="colorOutline">#DCE5F8</item>
+
+        <!-- ERROR -->
+        <item name="colorError">#E54860</item>
+
+        <!-- STATUS BAR -->
+        <item name="android:statusBarColor">#E9EEFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- NAVIGATION BAR -->
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- NONAKTIFKAN FORCE DARK -->
+        <item name="android:forceDarkAllowed">false</item>
+
+    </style>
+
+</resources>

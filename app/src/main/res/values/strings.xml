@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">TugasKu</string>
+
+    <!-- Auth -->
+    <string name="login_title">Masuk ke TugasKu</string>
+    <string name="register_title">Buat Akun</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Kata sandi</string>
+    <string name="hint_confirm_password">Ulangi kata sandi</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="go_register">Belum punya akun? Daftar</string>
+    <string name="go_login">Sudah punya akun? Masuk</string>
+    <string name="welcome_user">Halo, %1$s</string>
+    <string name="error_email_empty">Email tidak boleh kosong</string>
+    <string name="error_email_format">Format email tidak valid</string>
+    <string name="error_password_empty">Kata sandi tidak boleh kosong</string>
+    <string name="error_password_short">Kata sandi minimal 6 karakter</string>
+    <string name="error_password_mismatch">Kata sandi tidak sama</string>
+    <string name="error_wrong_credentials">Email atau kata sandi salah</string>
+    <string name="error_email_used">Email sudah terdaftar</string>
+    <string name="error_weak_password">Kata sandi terlalu lemah</string>
+    <string name="error_network">Tidak ada koneksi internet. Coba lagi.</string>
+    <string name="error_unknown">Terjadi kesalahan. Coba lagi.</string>
+
+    <!-- Navigasi -->
+    <string name="nav_tasks">Tugas</string>
+    <string name="nav_courses">Mata Kuliah</string>
+    <string name="nav_profile">Profil</string>
+    <string name="header_tasks">Tugas Saya</string>
+    <string name="header_courses">Mata Kuliah Saya</string>
+    <string name="header_profile">Profil</string>
+
+    <!-- Daftar -->
+    <string name="search_hint">Cari tugas atau mata kuliah</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_pending">Belum</string>
+    <string name="filter_done">Selesai</string>
+    <string name="empty_tasks">Belum ada tugas.\nKetuk tombol + untuk menambah.</string>
+    <string name="empty_courses">Belum ada mata kuliah.\nTambahkan mata kuliah dulu, lalu buat tugasnya.</string>
+    <string name="not_found">Tugas tidak ditemukan</string>
+    <string name="error_load">Gagal memuat data. Periksa koneksi internet.</string>
+    <string name="btn_add">Tambah</string>
+
+    <!-- Form -->
+    <string name="title_add_task">Tambah Tugas</string>
+    <string name="title_edit_task">Edit Tugas</string>
+    <string name="title_task_detail">Detail Tugas</string>
+    <string name="title_add_course">Tambah Mata Kuliah</string>
+    <string name="title_edit_course">Edit Mata Kuliah</string>
+    <string name="hint_title">Judul tugas</string>
+    <string name="hint_description">Deskripsi (opsional)</string>
+    <string name="hint_course">Mata kuliah</string>
+    <string name="hint_deadline">Deadline</string>
+    <string name="hint_priority">Prioritas</string>
+    <string name="cb_done">Tugas sudah selesai</string>
+    <string name="hint_course_name">Nama mata kuliah</string>
+    <string name="hint_lecturer">Dosen pengampu</string>
+    <string name="hint_day">Hari</string>
+    <string name="hint_time">Jam (contoh: 08.00 - 10.00)</string>
+    <string name="hint_room">Ruangan</string>
+    <string name="pick_deadline">Pilih deadline</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_mark_done">Tandai selesai</string>
+    <string name="btn_mark_pending">Tandai belum selesai</string>
+    <string name="saved">Berhasil disimpan</string>
+
+    <!-- Validasi dan dialog -->
+    <string name="error_required">Wajib diisi</string>
+    <string name="error_choose_course">Pilih mata kuliah</string>
+    <string name="error_choose_deadline">Pilih tanggal deadline</string>
+    <string name="error_no_course">Belum ada mata kuliah. Tambahkan dulu di tab Mata Kuliah.</string>
+    <string name="error_save">Gagal menyimpan. Coba lagi.</string>
+    <string name="dialog_delete_task_title">Hapus tugas?</string>
+    <string name="dialog_delete_task_msg">Tugas \"%1$s\" akan dihapus permanen.</string>
+    <string name="dialog_delete_course_title">Hapus mata kuliah?</string>
+    <string name="dialog_delete_course_msg">Mata kuliah \"%1$s\" akan dihapus permanen.</string>
+
+    <!-- Label -->
+    <string name="label_course">Mata kuliah: %1$s</string>
+    <string name="label_deadline">Deadline: %1$s</string>
+    <string name="label_priority">Prioritas: %1$s</string>
+    <string name="status_done">Selesai</string>
+    <string name="status_pending">Belum selesai</string>
+    <string name="status_overdue">Terlambat</string>
+    <string name="no_description">Tidak ada deskripsi</string>
+    <string name="course_schedule">%1$s, %2$s</string>
+    <string name="course_room">Ruang %1$s</string>
+    <string name="profile_stats">Belum selesai: %1$d\nSelesai: %2$d\nTerlambat: %3$d</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_channel">Pengingat Deadline</string>
+    <string name="notif_title">Deadline tugas mendekat</string>
+    <string name="notif_text">%1$s (%2$s)</string>
+    <string name="notif_denied">Izin notifikasi ditolak. Pengingat tidak akan muncul, tetapi aplikasi tetap berfungsi.</string>
+    <string name="welcome_title">Selamat Datang!</string>
+    <string name="login_subtitle">Masuk untuk mengelola tugas harianmu</string>
+    <string name="register_subtitle">Buat akun untuk mulai mencatat tugasmu</string>
+</resources>

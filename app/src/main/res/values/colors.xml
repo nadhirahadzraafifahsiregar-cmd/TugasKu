@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palet Warna Terang & Colorful ala Startup -->
+    <color name="tk_bg">#F1F5F9</color>          <!-- Latar Belakang Putih Kebiruan Lembut -->
+    <color name="tk_surface">#FFFFFF</color>     <!-- Kartu Putih Bersih -->
+    <color name="tk_field">#F8FAFC</color>       <!-- Input Field Sangat Terang -->
+    <color name="tk_outline">#E2E8F0</color>     <!-- Garis Tepi Halus -->
+
+    <color name="tk_primary">#2563EB</color>     <!-- Biru Elektrik Cerah -->
+    <color name="tk_primary_container">#DBEAFE</color>
+    <color name="tk_accent">#0EA5E9</color>      <!-- Cyan / Biru Langit -->
+    <color name="tk_pink">#F43F5E</color>        <!-- Pink / Merah Aksen Cerah -->
+    <color name="tk_yellow">#F59E0B</color>      <!-- Kuning Hangat -->
+
+    <color name="tk_text">#0F172A</color>        <!-- Teks Hitam Keabuan Pekat (Kontras Tinggi) -->
+    <color name="tk_muted">#64748B</color>       <!-- Teks Sekunder Abu-abu -->
+    <color name="tk_high">#EF4444</color>
+    <color name="tk_mid">#F59E0B</color>
+    <color name="tk_low">#10B981</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TugasKuFilterChip"
+        parent="Widget.Material3.Chip.Filter">
+
+        <item name="chipBackgroundColor">
+            @color/tasks_chip_colors
+        </item>
+
+        <item name="android:textColor">
+            @color/tasks_chip_text_colors
+        </item>
+
+        <item name="chipCornerRadius">50dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconVisible">false</item>
+
+    </style>
+
+</resources>
